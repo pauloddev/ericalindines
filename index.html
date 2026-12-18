@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Érica Lindines Fotografia</title>
+<meta name="claude:search" content="Linkpage de uma fotógrafa de studio em Taboão da Serra: foto 4:5 com cantos arredondados, logo dourado, botões em liquid glass, galeria de ensaios, carrossel de vídeos, endereço, contatos e formulário que abre o WhatsApp. Fundo branco.">
+<meta name="description" content="Eternizando histórias. Ensaios de gestante, feminino, casal, família, infantil, smash the cake e aniversário, somente studio, em Taboão da Serra - SP. Mais de 1500 ensaios realizados.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Érica Lindines Fotografia">
+<meta property="og:description" content="Eternizando histórias. Ensaios somente em studio, em Taboão da Serra - SP.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ericalindines.vercel.app">
+<meta property="og:image" content="https://ericalindines.vercel.app/og.png">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://ericalindines.vercel.app/og.png">
+<link rel="icon" href="og.png">
+<style>
+@font-face{font-family:Cormorant;font-weight:400;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:600;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-style:italic;font-weight:400;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:300;src:url(fonts/jost-latin-300-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:500;src:url(fonts/jost-latin-500-normal.woff2) format("woff2");font-display:swap}
+
+:root{--bg:#fff;--ink:#2e2e2e;--soft:#6b6b6b;--line:#e8e4dc;--tint:#f7f5f1;--gold:#a8853f}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.6;min-height:100vh;overflow-x:hidden}
+/* luz suave atrás do vidro */
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;background:
+ radial-gradient(42% 28% at 12% 10%,rgba(214,178,112,.42),transparent 70%),
+ radial-gradient(38% 26% at 92% 38%,rgba(238,172,178,.32),transparent 70%),
+ radial-gradient(44% 28% at 16% 82%,rgba(214,178,112,.36),transparent 70%),
+ radial-gradient(36% 24% at 88% 92%,rgba(238,172,178,.26),transparent 70%)}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Cormorant,Georgia,serif}
+
+#intro{position:fixed;inset:0;z-index:100;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .8s ease,visibility .8s}
+#intro.hide{opacity:0;visibility:hidden}
+#intro img{width:min(62vw,280px);opacity:0;transform:scale(.94);animation:introIn 1.3s .2s ease forwards}
+@keyframes introIn{to{opacity:1;transform:none}}
+
+.wrap{max-width:520px;margin:0 auto;padding:0 22px 40px}
+
+/* hero */
+.hero{padding-top:34px;text-align:center}
+.arch{width:min(82%,340px);aspect-ratio:4/5;margin:0 auto;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 18px 50px rgba(0,0,0,.14)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.logo{display:block;width:min(64%,250px);height:auto;margin:22px auto 0}
+.tag{font-family:Cormorant,serif;font-style:italic;font-size:23px;margin:10px auto 0;line-height:1.3}
+.pill{display:inline-flex;align-items:center;gap:8px;margin-top:16px;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:400;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pill svg{width:17px;height:17px;color:var(--gold)}
+
+/* botões liquid glass */
+.btns{display:grid;gap:12px;margin-top:26px}
+.btn{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:16px 22px;font-size:15px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);cursor:pointer;font-family:inherit;
+ border:1px solid rgba(255,255,255,.75);
+ background:linear-gradient(135deg,rgba(255,255,255,.68),rgba(255,255,255,.16));
+ -webkit-backdrop-filter:blur(16px) saturate(190%);backdrop-filter:blur(16px) saturate(190%);
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -10px 18px rgba(168,133,63,.16),inset 0 0 0 1px rgba(168,133,63,.14),0 10px 28px rgba(110,80,35,.18);
+ transition:transform .25s ease,box-shadow .25s ease}
+.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,0) 52%);opacity:.6}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);transition:left .8s ease}
+.btn:hover::after{left:140%}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn.solid{color:#fff;border-color:rgba(255,255,255,.3);
+ background:linear-gradient(135deg,rgba(70,70,70,.86),rgba(18,18,18,.74));
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.5),inset 0 -10px 18px rgba(0,0,0,.4),0 12px 30px rgba(0,0,0,.3)}
+.btn.solid::before{opacity:.3}
+.btn.sm{text-transform:none;letter-spacing:.02em;font-size:15px;padding:14px 18px}
+.btn svg{width:18px;height:18px;flex:none}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo .btn{padding:15px 10px;font-size:13px}
+
+section{margin-top:56px}
+.eyebrow{display:block;text-align:center;letter-spacing:.45em;font-size:11px;text-transform:uppercase;color:var(--gold);padding-left:.45em}
+h2{font-family:Cormorant,serif;font-weight:500;font-size:34px;line-height:1.1;text-align:center;margin:8px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0 26px;color:var(--gold)}
+.orn::before,.orn::after{content:"";height:1px;width:46px;background:var(--line)}
+.note{margin-top:22px;text-align:center;background:rgba(247,245,241,.75);border-radius:16px;padding:18px 20px;font-family:Cormorant,serif;font-style:italic;font-size:20px;line-height:1.35}
+
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ph{display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--tint)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.ph:hover img{transform:scale(1.04)}
+
+/* carrossel de vídeos */
+.vcar{position:relative;margin:0 -22px;overflow:hidden;padding:8px 0 26px}
+.vtrack{display:flex;gap:14px;will-change:transform;transition:transform .55s cubic-bezier(.22,.8,.3,1)}
+.vc{flex:none;width:62vw;max-width:300px;aspect-ratio:540/742;border-radius:20px;overflow:hidden;background:var(--tint);transform:scale(.84);opacity:.75;filter:blur(5px);transition:transform .55s ease,filter .55s ease,opacity .55s ease;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.vc.on{transform:scale(1);opacity:1;filter:none}
+.vc video{width:100%;height:100%;object-fit:cover;display:block}
+.vnav{position:absolute;top:50%;z-index:3;width:46px;height:46px;margin-top:-23px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;
+ border:1px solid rgba(255,255,255,.55);
+ background:linear-gradient(135deg,rgba(70,70,70,.7),rgba(18,18,18,.5));
+ -webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.6),inset 0 -6px 12px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.22)}
+.vnav svg{width:20px;height:20px}
+.vnav.prev{left:8px}.vnav.next{right:8px}
+
+/* ensaios */
+.svcs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svc{cursor:pointer;display:flex;align-items:center;gap:11px;height:62px;padding:0 14px;border:1px solid rgba(255,255,255,.8);border-radius:16px;
+ background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.3));-webkit-backdrop-filter:blur(12px) saturate(170%);backdrop-filter:blur(12px) saturate(170%);
+ box-shadow:inset 0 1px 1px #fff,0 6px 18px rgba(110,80,35,.12),inset 0 0 0 1px var(--line);
+ opacity:0;transform:translateY(14px) scale(.96);transition:opacity .5s ease,transform .5s ease,background .25s,color .25s}
+.svc svg{width:26px;height:26px;flex:none;color:var(--gold);transition:color .25s,transform .4s}
+.svc span{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.svc b{font-family:Cormorant,serif;font-weight:600;font-size:18px}
+.svc small{font-size:11px;color:var(--soft);letter-spacing:.02em;transition:color .25s}
+.reveal.in .svc{opacity:1;transform:none}
+.reveal.in .svc:nth-child(2){transition-delay:.06s}.reveal.in .svc:nth-child(3){transition-delay:.12s}.reveal.in .svc:nth-child(4){transition-delay:.18s}
+.reveal.in .svc:nth-child(5){transition-delay:.24s}.reveal.in .svc:nth-child(6){transition-delay:.3s}.reveal.in .svc:nth-child(7){transition-delay:.36s}.reveal.in .svc:nth-child(8){transition-delay:.42s}
+.svc:hover,.svc:active{background:linear-gradient(135deg,rgba(70,70,70,.86),rgba(18,18,18,.74));color:#fff;transition-delay:0s}
+.svc:hover svg,.svc:active svg{color:#fff;transform:scale(1.15) rotate(-6deg)}
+.svc:hover small,.svc:active small{color:#ccc}
+
+/* o estúdio */
+.bio{text-align:center;font-family:Cormorant,serif;font-size:22px;line-height:1.4;margin-bottom:22px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{border:1px solid var(--line);border-radius:18px;padding:18px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:108px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.fact .n{font-family:Cormorant,serif;font-weight:600;font-size:27px;line-height:1.1;color:var(--ink)}
+.fact .t{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.35}
+
+.card{border:1px solid var(--line);border-radius:22px;padding:24px 22px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.card .lead{text-align:center;font-family:Cormorant,serif;font-size:23px;font-weight:500;margin-bottom:4px}
+.card .txt{text-align:center;font-size:15px;color:var(--soft);margin-bottom:18px}
+.stack{display:grid;gap:10px}
+.addr{text-align:center}
+.addr p{font-size:16px;line-height:1.7}
+.addr .serif{font-size:23px;font-weight:500;margin-bottom:4px}
+.addr .btn{margin-top:20px}
+
+form{display:grid;gap:12px}
+label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);display:block;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-weight:300;font-size:16px;color:var(--ink);background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:14px 16px;outline:none;transition:border .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+.hint{font-size:13px;color:var(--soft);text-align:center;margin-top:2px}
+
+footer{margin-top:60px;padding-top:26px;border-top:1px solid var(--line);text-align:center}
+footer img{width:150px;height:auto}
+footer p{font-size:13px;color:var(--soft);margin-top:6px}
+.credit{display:inline-block;margin-top:18px;font-size:13px;color:var(--soft)}
+.credit a{font-weight:700;color:#f26a1b}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<div id="intro"><img src="assets/logo.png" alt="Érica Lindines Fotografia"></div>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div class="arch"><img src="assets/erica.jpg" alt="Érica Lindines, fotógrafa"></div>
+    <h1><img class="logo" src="assets/logo.png" alt="Érica Lindines Fotografia"></h1>
+    <p class="tag">Eternizando histórias</p>
+    <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.6"/></svg><span><b style="font-weight:500">+1500</b> ensaios realizados</span></span>
+
+    <div class="btns">
+      <a class="btn solid" id="ctaAgendar" href="https://wa.me/5511952145137" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+        Agendar meu ensaio
+      </a>
+      <div class="duo">
+        <a class="btn" href="https://www.instagram.com/fotografa_ericalindinesstudio/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+          Instagram
+        </a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mielle+516+Tabo%C3%A3o+da+Serra+SP" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Como chegar
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="reveal">
+    <span class="eyebrow">Portfólio</span>
+    <h2>Momentos em destaque</h2>
+    <div class="orn">✦</div>
+    <div class="gal"><a class="ph" href="assets/f01.jpg"><img src="assets/f01.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f02.jpg"><img src="assets/f02.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f03.jpg"><img src="assets/f03.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f04.jpg"><img src="assets/f04.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f05.jpg"><img src="assets/f05.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f06.jpg"><img src="assets/f06.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f07.jpg"><img src="assets/f07.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f08.jpg"><img src="assets/f08.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f09.jpg"><img src="assets/f09.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f10.jpg"><img src="assets/f10.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f11.jpg"><img src="assets/f11.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a><a class="ph" href="assets/f12.jpg"><img src="assets/f12.jpg" alt="Ensaio fotográfico Érica Lindines" loading="lazy"></a></div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Vídeos</span>
+    <h2>Bastidores e encantos</h2>
+    <div class="orn">✦</div>
+    <div class="vcar" id="vcar">
+      <div class="vtrack" id="vtrack"><div class="vc"><video data-src="videos/v01.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v02.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v03.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v04.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v05.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v06.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v07.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v08.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v09.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v10.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v11.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v12.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v13.mp4" muted loop playsinline preload="metadata"></video></div></div>
+      <button class="vnav prev" id="vprev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="vnav next" id="vnext" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">O estúdio</span>
+    <h2>Eternizando histórias</h2>
+    <div class="orn">✦</div>
+    <p class="bio">Todos os tipos de ensaio fotográfico, somente em studio. Retratos, gestantes, crianças, casais e famílias registrados com carinho em Taboão da Serra.</p>
+    <div class="facts">
+      <div class="fact"><span class="n">+1500</span><span class="t">ensaios realizados</span></div>
+      <div class="fact"><span class="n">Somente studio</span><span class="t">cenários e iluminação profissional</span></div>
+      <div class="fact"><span class="n">Hora marcada</span><span class="t">atendimento exclusivo e sem pressa</span></div>
+      <div class="fact"><span class="n">Taboão da Serra</span><span class="t">São Paulo</span></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Ensaios</span>
+    <h2>Escolha o seu<br>ensaio no studio</h2>
+    <div class="orn">✦</div>
+    <div class="svcs"><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="4.5" r="2.2"/><path d="M9.5 9c-1.6 1.2-1.8 3.6-.6 5.4 1 1.5 3.2 1.6 4.6.6 1.9-1.4 1.7-4.4-.3-5.6-1-.6-2.6-.8-3.7-.4z"/><path d="M9.5 14.5 8.5 21M13 15l1.2 6"/></svg><span><b>Gestante</b></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.4" r="3.4"/><path d="M5.5 21c.4-4 3.1-6.5 6.5-6.5s6.1 2.5 6.5 6.5"/><path d="M8.6 7.6C8.8 4.8 10.3 3.4 12 3.4s3.2 1.4 3.4 4.2"/></svg><span><b>Feminino</b></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.6 0 5.8 3 5.4 6.2-.4 3-2.6 5.3-5.4 5.3s-5-2.3-5.4-5.3C6.2 6 8.4 3 12 3z"/><path d="M11.2 14.5 12 16l.8-1.5"/><path d="M12 16c-1.2 1.4 1.2 2.6 0 5"/><path d="M9.5 6.5c.4-.9 1-1.4 1.8-1.7"/></svg><span><small>ensaio de</small><b>Aniversário</b></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="7.5" r="2.7"/><circle cx="15.5" cy="7.5" r="2.7"/><path d="M3.5 19c0-3.6 2.2-5.8 5-5.8M20.5 19c0-3.6-2.2-5.8-5-5.8"/><path d="M12 20.5l-2.6-2.5a1.7 1.7 0 0 1 2.6-2.2 1.7 1.7 0 0 1 2.6 2.2z"/></svg><span><b>Casal</b></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/><path d="M12 7.6V4M9.5 5l2.5 2.6L14.5 5"/></svg><span><b>Intimista</b><small>sensual</small></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="6.5" r="2.6"/><circle cx="16.5" cy="6.5" r="2.6"/><circle cx="12.2" cy="14.5" r="1.9"/><path d="M3 18v-3a3.5 3.5 0 0 1 3.5-3.5h3M21 18v-3a3.5 3.5 0 0 0-3.5-3.5h-3"/><path d="M9.5 21v-2.5a2.7 2.7 0 0 1 5.4 0V21"/></svg><span><b>Família</b></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="6.5" r="2.5"/><circle cx="12" cy="13" r="7"/><circle cx="12" cy="15" r="2.4"/><circle cx="9.6" cy="11.4" r=".6" fill="currentColor"/><circle cx="14.4" cy="11.4" r=".6" fill="currentColor"/></svg><span><b>Infantil</b></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6z"/><path d="M5 16c2 1.4 3.3 1.4 5 0s3-1.4 4 0 3 1.4 5 0"/><path d="M12 12V8"/><path d="M12 3.2c1.2 1.3 1.2 2.6 0 3.6-1.2-1-1.2-2.3 0-3.6z"/><path d="M3 20h18"/></svg><span><b>Smash the Cake</b></span></div></div>
+    <div class="note">Ensaios somente em studio. Não cubro eventos.</div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Atendimento</span>
+    <h2>Fale comigo</h2>
+    <div class="orn">✦</div>
+    <div class="card">
+      <p class="lead">Somente com hora marcada</p>
+      <p class="txt">Chame no WhatsApp e escolha o melhor dia para o seu ensaio.</p>
+      <div class="stack">
+        <a class="btn solid sm" href="https://wa.me/5511952145137" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/></svg>(11) 95214-5137</a>
+        <a class="btn sm" href="mailto:fotografaericalindines@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>fotografaericalindines@gmail.com</a>
+        <a class="btn sm" href="https://www.facebook.com/lindinesfotos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8.5V7c0-.8.5-1.2 1.3-1.2H17V3h-2.4C12.2 3 11 4.5 11 6.8v1.7H8.5V12H11v9h3v-9h2.6l.4-3.5z"/></svg>Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Studio</span>
+    <h2>Onde nos encontrar</h2>
+    <div class="orn">✦</div>
+    <div class="card addr">
+      <p class="serif">Studio Érica Lindines</p>
+      <p>Rua José Mielle, 516<br>Jardim Trianon<br>Taboão da Serra – SP · 06783-240</p>
+      <a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mielle+516+Tabo%C3%A3o+da+Serra+SP" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+  </section>
+
+  <section class="reveal" id="agendar">
+    <span class="eyebrow">Agenda</span>
+    <h2>Vamos conversar?</h2>
+    <div class="orn">✦</div>
+    <form id="form">
+      <div><label for="nome">Seu nome</label><input id="nome" type="text" placeholder="Como posso te chamar?" autocomplete="name"></div>
+      <div><label for="tipo">Tipo de ensaio</label>
+        <select id="tipo">
+          <option value="">Escolha (opcional)</option>
+          <option>Gestante</option><option>Feminino</option><option>Aniversário</option>
+          <option>Casal</option><option>Intimista</option><option>Família</option>
+          <option>Infantil</option><option>Smash the Cake</option>
+        </select></div>
+      <div><label for="msg">Mensagem</label><textarea id="msg" placeholder="Conte um pouquinho sobre o que você sonha..."></textarea></div>
+      <button class="btn solid" type="submit">Enviar mensagem</button>
+      <p class="hint">Nenhum campo é obrigatório.</p>
+    </form>
+  </section>
+
+  <footer>
+    <img src="assets/logo.png" alt="Érica Lindines Fotografia">
+    <p>Taboão da Serra – SP</p>
+    <span class="credit">Página criada por <a href="https://wa.me/5513996884284" target="_blank" rel="noopener">Logotop Design</a></span>
+  </footer>
+</main>
+
+<script>
+const WHATS = "5511952145137";
+const INSTA = "fotografa_ericalindinesstudio";
+
+window.addEventListener("load",()=>setTimeout(()=>document.getElementById("intro").classList.add("hide"),2100));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* carrossel de vídeos: infinito, centro em destaque */
+(function(){
+  const track=document.getElementById("vtrack"),car=document.getElementById("vcar");
+  const orig=[...track.children],N=orig.length;
+  const before=orig.map(n=>n.cloneNode(true)),after=orig.map(n=>n.cloneNode(true));
+  before.forEach(n=>track.insertBefore(n,track.firstChild));after.forEach(n=>track.appendChild(n));
+  let idx=N,busy=false;
+  const items=()=>[...track.children];
+  function load(v){if(!v.getAttribute("src")){v.src=v.dataset.src+"#t=0.1"}}
+  function pos(anim){
+    const its=items(),it=its[idx];
+    const x=it.offsetLeft+it.offsetWidth/2-car.clientWidth/2;
+    track.style.transition=anim?"":"none";
+    track.style.transform="translateX("+(-x)+"px)";
+    its.forEach((e,i)=>{
+      const v=e.firstChild;e.classList.toggle("on",i===idx);
+      if(Math.abs(i-idx)<=2)load(v);
+      if(i===idx){if(anim)v.currentTime=0;v.play().catch(()=>{})}else v.pause();
+    });
+  }
+  function go(d){
+    if(busy)return;busy=true;idx+=d;pos(true);
+    setTimeout(()=>{
+      if(idx>=2*N)idx-=N; if(idx<N)idx+=N;
+      pos(false);busy=false;
+    },580);
+  }
+  document.getElementById("vnext").onclick=()=>go(1);
+  document.getElementById("vprev").onclick=()=>go(-1);
+  items().forEach((e,i)=>e.addEventListener("click",()=>{if(i>idx)go(1);else if(i<idx)go(-1)}));
+  let sx=null;car.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+  car.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);sx=null});
+  window.addEventListener("resize",()=>pos(false));
+  window.addEventListener("load",()=>setTimeout(()=>pos(false),50));
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)items().forEach(e=>e.firstChild.pause());else pos(false)});
+  new IntersectionObserver(es=>es.forEach(e=>{const v=items()[idx].firstChild;e.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.2}).observe(car);
+  pos(false);
+})();
+
+/* mensagem personalizada */
+function montar(){
+  const n=document.getElementById("nome").value.trim();
+  const t=document.getElementById("tipo").value;
+  const m=document.getElementById("msg").value.trim();
+  let txt="Olá, Érica!";
+  txt+=n?" Me chamo "+n+" e vim pela sua linkpage.":" Vim pela sua linkpage.";
+  txt+=t?" Gostaria de agendar um ensaio de "+t+".":" Gostaria de agendar um ensaio.";
+  if(m) txt+=" "+m;
+  return txt;
+}
+function enviar(){
+  const txt=montar();
+  if(WHATS){window.open("https://wa.me/"+WHATS+"?text="+encodeURIComponent(txt),"_blank");}
+  else{try{navigator.clipboard.writeText(txt)}catch(e){}window.open("https://ig.me/m/"+INSTA,"_blank");}
+}
+document.getElementById("form").addEventListener("submit",e=>{e.preventDefault();enviar()});
+document.getElementById("ctaAgendar").addEventListener("click",e=>{e.preventDefault();enviar()});
+document.querySelectorAll(".svc").forEach(c=>c.addEventListener("click",()=>{
+  const k=c.querySelector("b").textContent.trim();
+  const s=document.getElementById("tipo");
+  [...s.options].forEach(o=>{if(o.text===k)s.value=o.value});
+  document.getElementById("agendar").scrollIntoView({behavior:"smooth"});
+}));
+</script>
+</body>
+</html>
